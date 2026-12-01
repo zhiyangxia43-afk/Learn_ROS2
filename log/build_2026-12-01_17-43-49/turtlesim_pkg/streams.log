@@ -1,0 +1,37 @@
+[60.053s] Invoking command in '/home/xia/dev_ws/src/turtlesim_pkg': PYTHONPATH=/home/xia/dev_ws/build/turtlesim_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xia/dev_ws/install/turtlesim_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtlesim_pkg build --build-base /home/xia/dev_ws/build/turtlesim_pkg/build install --record /home/xia/dev_ws/build/turtlesim_pkg/install.log --install-scripts $base/lib/turtlesim_pkg --single-version-externally-managed install_data
+[60.275s] running egg_info
+[60.275s] creating ../../build/turtlesim_pkg/turtlesim_pkg.egg-info
+[60.275s] writing ../../build/turtlesim_pkg/turtlesim_pkg.egg-info/PKG-INFO
+[60.276s] writing dependency_links to ../../build/turtlesim_pkg/turtlesim_pkg.egg-info/dependency_links.txt
+[60.276s] writing entry points to ../../build/turtlesim_pkg/turtlesim_pkg.egg-info/entry_points.txt
+[60.276s] writing requirements to ../../build/turtlesim_pkg/turtlesim_pkg.egg-info/requires.txt
+[60.276s] writing top-level names to ../../build/turtlesim_pkg/turtlesim_pkg.egg-info/top_level.txt
+[60.276s] writing manifest file '../../build/turtlesim_pkg/turtlesim_pkg.egg-info/SOURCES.txt'
+[60.278s] reading manifest file '../../build/turtlesim_pkg/turtlesim_pkg.egg-info/SOURCES.txt'
+[60.279s] writing manifest file '../../build/turtlesim_pkg/turtlesim_pkg.egg-info/SOURCES.txt'
+[60.279s] running build
+[60.279s] running build_py
+[60.279s] creating /home/xia/dev_ws/build/turtlesim_pkg/build
+[60.279s] creating /home/xia/dev_ws/build/turtlesim_pkg/build/lib
+[60.279s] creating /home/xia/dev_ws/build/turtlesim_pkg/build/lib/turtlesim_pkg
+[60.279s] copying turtlesim_pkg/__init__.py -> /home/xia/dev_ws/build/turtlesim_pkg/build/lib/turtlesim_pkg
+[60.279s] copying turtlesim_pkg/turtlsim_ctrl_node.py -> /home/xia/dev_ws/build/turtlesim_pkg/build/lib/turtlesim_pkg
+[60.279s] running install
+[60.279s] running install_lib
+[60.280s] creating /home/xia/dev_ws/install/turtlesim_pkg/lib/python3.10/site-packages/turtlesim_pkg
+[60.280s] copying /home/xia/dev_ws/build/turtlesim_pkg/build/lib/turtlesim_pkg/__init__.py -> /home/xia/dev_ws/install/turtlesim_pkg/lib/python3.10/site-packages/turtlesim_pkg
+[60.280s] copying /home/xia/dev_ws/build/turtlesim_pkg/build/lib/turtlesim_pkg/turtlsim_ctrl_node.py -> /home/xia/dev_ws/install/turtlesim_pkg/lib/python3.10/site-packages/turtlesim_pkg
+[60.280s] byte-compiling /home/xia/dev_ws/install/turtlesim_pkg/lib/python3.10/site-packages/turtlesim_pkg/__init__.py to __init__.cpython-310.pyc
+[60.280s] byte-compiling /home/xia/dev_ws/install/turtlesim_pkg/lib/python3.10/site-packages/turtlesim_pkg/turtlsim_ctrl_node.py to turtlsim_ctrl_node.cpython-310.pyc
+[60.281s] running install_data
+[60.281s] creating /home/xia/dev_ws/install/turtlesim_pkg/share/ament_index
+[60.281s] creating /home/xia/dev_ws/install/turtlesim_pkg/share/ament_index/resource_index
+[60.281s] creating /home/xia/dev_ws/install/turtlesim_pkg/share/ament_index/resource_index/packages
+[60.282s] copying resource/turtlesim_pkg -> /home/xia/dev_ws/install/turtlesim_pkg/share/ament_index/resource_index/packages
+[60.282s] copying package.xml -> /home/xia/dev_ws/install/turtlesim_pkg/share/turtlesim_pkg
+[60.282s] running install_egg_info
+[60.283s] Copying ../../build/turtlesim_pkg/turtlesim_pkg.egg-info to /home/xia/dev_ws/install/turtlesim_pkg/lib/python3.10/site-packages/turtlesim_pkg-0.0.0-py3.10.egg-info
+[60.284s] running install_scripts
+[60.301s] Installing turtlsim_ctrl_node script to /home/xia/dev_ws/install/turtlesim_pkg/lib/turtlesim_pkg
+[60.301s] writing list of installed files to '/home/xia/dev_ws/build/turtlesim_pkg/install.log'
+[90.064s] Invoked command in '/home/xia/dev_ws/src/turtlesim_pkg' returned '0': PYTHONPATH=/home/xia/dev_ws/build/turtlesim_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xia/dev_ws/install/turtlesim_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtlesim_pkg build --build-base /home/xia/dev_ws/build/turtlesim_pkg/build install --record /home/xia/dev_ws/build/turtlesim_pkg/install.log --install-scripts $base/lib/turtlesim_pkg --single-version-externally-managed install_data

@@ -1,0 +1,3 @@
+[console_scripts]
+turtlsim_ctrl_node = turtlesim_pkg.turtlsim_ctrl_node:main
+
