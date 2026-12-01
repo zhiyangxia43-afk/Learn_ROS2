@@ -24,7 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'turtlsim_ctrl_node = turtlesim_pkg.turtlsim_ctrl_node:main'
+            'turtlsim_ctrl_node = turtlesim_pkg.turtlsim_ctrl_node:main',
+            'turtle_gui_ctrl_node = turtlesim_pkg.turtle_gui_ctrl_node:main',
         ],
     },
 )
